@@ -96,7 +96,7 @@ licensed under [Creative Commons BY 3.0][icon-license].
 
 
 [area-study]:       https://forwardobserver.com/how-to-build-an-area-study-for-emergencies-and-community-security/
-[blog]:             https://gridscout.net/gazette/
+[blog]:             https://gridscout.net/blog/
 [duralar]:          https://smile.amazon.com/gp/product/B0015LWRZY
 [github]:           https://github.com/jeremyreeder/gridscout-map#installing-gridscout-map
 [freepik]:          https://www.freepik.com
