@@ -3,8 +3,6 @@ layout: default
 title: GridScout Map
 ---
 
-# GridScout Map
-
 This is the console-based Google Maps search tool that you didn't know you
 needed. It'll help you make better use of your paper maps. Without it, the
 process of finding and marking places of interest is tedious. Let GridScout
@@ -85,18 +83,14 @@ configuration of your browser, it may be possible for GISsurfer to determine
 your actual location regardless of the base location that you used for your
 searches. If this is a serious problem for you, then don't use the aerial view.
 
-## Blog
-Subscribe to the [GridScout™ blog][blog] to keep up on our manly pursuits.
-
-# Legal notice
+## Legal notice
 Site icon, made by [Freepik][freepik] from [flaticon.com][flaticon], is
 licensed under [Creative Commons BY 3.0][icon-license].
 
-<div class="post-metadata">© 2018-2024 gridscout.net &amp; Jeremy Reeder</div>
+<div class="post-metadata">© 2018-2024 <a href="https://gridscout.net/">gridscout.net</a> &amp; Jeremy Reeder</div>
 
 
 [area-study]:       https://forwardobserver.com/how-to-build-an-area-study-for-emergencies-and-community-security/
-[blog]:             https://gridscout.net/blog/
 [duralar]:          https://smile.amazon.com/gp/product/B0015LWRZY
 [github]:           https://github.com/jeremyreeder/gridscout-map#installing-gridscout-map
 [freepik]:          https://www.freepik.com
