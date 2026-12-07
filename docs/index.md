@@ -83,20 +83,13 @@ configuration of your browser, it may be possible for GISsurfer to determine
 your actual location regardless of the base location that you used for your
 searches. If this is a serious problem for you, then don't use the aerial view.
 
-## Legal notice
-Site icon, made by [Freepik][freepik] from [flaticon.com][flaticon], is
-licensed under [Creative Commons BY 3.0][icon-license].
-
 <div class="post-metadata">© 2018-2024 <a href="https://gridscout.net/">gridscout.net</a> &amp; Jeremy Reeder</div>
 
 
 [area-study]:       https://forwardobserver.com/how-to-build-an-area-study-for-emergencies-and-community-security/
 [duralar]:          https://smile.amazon.com/gp/product/B0015LWRZY
 [github]:           https://github.com/jeremyreeder/gridscout-map#installing-gridscout-map
-[freepik]:          https://www.freepik.com
-[flaticon]:         https://www.flaticon.com
 [gis-surfer]:       https://gissurfer.com
-[icon-license]:     http://creativecommons.org/licenses/by/3.0
 [jeremy-key]:       publickey.jeremy@gridscout.net.asc
 [mgrs]:             https://en.wikipedia.org/wiki/Military_Grid_Reference_System
 [mytopo]:           https://www.mytopo.com
